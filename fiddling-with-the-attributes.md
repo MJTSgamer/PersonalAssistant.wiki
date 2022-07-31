@@ -24,7 +24,37 @@ Okay, so the Command attribute is a by far the most handy thing i've made. you c
         Paige.SpeakAsync("Hey there, How can i help you today?");
     }
 
-    //How handy is that, and the beauty of it is that the command is already implemented in the speech recognizer. so you don't have to worry about 
+    //How handy is that, and the beauty of it is that the command is already implemented in the speech recognizer. 
+    //so you don't have to worry about 
     //anything :).
 ```
 for more 'behind  the scenes' explenation go to: [fiddling with the attributes Extended](...)
+
+
+***
+
+
+# ConfidenceAttribute Explained
+The System also includes a second attribute called the ConfidenceAttribute, it handles some less needed work, but is very handy none the less.
+You can add it to the same method as the CommandAttribute and it controls how confident the speech recognizion system has to be in order to allow it to execute certain code.
+
+```cs
+    //this shows how:
+
+    [Command("Hello")]
+    [Confidence(90)]
+    public void Hello()
+    {
+        Paige.SpeakAsync("Hey there, How can i help you today?");
+    }
+
+    //It takes a number between 0 and 100 and that is how confident the speech recognizion system has to be.
+    //If the output is 70 the command will not execute, if it is 91 it will because simple math 
+    //91 < 90 = right 👍
+    //70 < 90 = wrong 👎 
+
+    //Good to know too, is that if you do not add the attribute, then the Confidence level has to be higher then 75. i found that a pretty good 'general' 
+    //confidence level.
+```
+
+That is everything you need to know about the attributes.
