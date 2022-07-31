@@ -28,7 +28,7 @@ Okay, so the Command attribute is a by far the most handy thing i've made. you c
     //so you don't have to worry about 
     //anything :).
 ```
-for more 'behind  the scenes' explenation go to: [fiddling with the attributes Extended](...)
+for more 'behind  the scenes' explenation go to: [fiddling with the attributes Extended](https://github.com/MJTSgamer/PersonalAssistant/wiki/fiddling-with-the-attributes-Extended)
 
 
 ***
@@ -59,4 +59,4 @@ You can add it to the same method as the CommandAttribute and it controls how co
 
 That is everything you need to know about the attributes.
 
-again for more 'behind  the scenes' explenation go to: [fiddling with the attributes Extended](...)
+again for more 'behind  the scenes' explenation go to: [fiddling with the attributes Extended](https://github.com/MJTSgamer/PersonalAssistant/wiki/fiddling-with-the-attributes-Extended)
