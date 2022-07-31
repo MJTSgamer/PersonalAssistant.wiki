@@ -58,3 +58,5 @@ You can add it to the same method as the CommandAttribute and it controls how co
 ```
 
 That is everything you need to know about the attributes.
+
+again for more 'behind  the scenes' explenation go to: [fiddling with the attributes Extended](...)
