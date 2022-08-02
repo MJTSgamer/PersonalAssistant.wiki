@@ -50,4 +50,33 @@ With that out of the way let's dive into the code:
 But then how do we invoke a command?
 
 That is increadably simple!
-what you do is invoke the [InvokeCommand(string, double)](https://github.com/MJTSgamer/PersonalAssistant/blob/master/PersonalAssistant/Services/CommandSystem.cs#L49) method
+what you do is invoke the [InvokeCommand(string, double)](https://github.com/MJTSgamer/PersonalAssistant/blob/master/PersonalAssistant/Services/CommandSystem.cs#L49) method with the given parameters. which are the command that the speech engine recognized, and the confidence level that the  speech engine has in it. 
+
+Lets go trough the code shall we.
+
+```cs
+ 1     public void InvokeCommand(string CommandName, double Confidence)
+ 2     {
+ //we loop over every method inside the methods array
+ 3         foreach (MethodInfo method in methods)
+ 4         {
+ //then we get the commandAttribute from it
+ 5             CommandAttribute commandAttribute = (CommandAttribute) method.GetCustomAttributes(typeof(CommandAttribute), false).FirstOrDefault();
+ 6             ConfidenceAttribute confidenceAttribute = (ConfidenceAttribute) method.GetCustomAttributes(typeof(ConfidenceAttribute), 
+ 7             false).FirstOrDefault();
+ 8
+ //we loop over all the commands that are in the commandAttribute           
+ 9             for (int i = 0; i < commandAttribute.Commands.Length; i++)
+10             {
+ //we check if  the command matches and if the confidence level is higher or eqeul to the hard level of confidence inside the confidenceAttrribute*
+11                 if (commandAttribute.Commands[i].ToLower() == CommandName.ToLower() && confidenceAttribute.Confidence <= Confidence)
+12                 {
+ //and if all the check pass, we invoke that method and return.
+13                     method.Invoke(CommandClass, null);
+14                     return;
+15                 }
+16             }
+17         }
+18     }
+```
+*Or the fallbackConfidenceAttribute
