@@ -53,7 +53,8 @@ You can add it to the same method as the CommandAttribute and it controls how co
     //91 < 90 = right 👍
     //70 < 90 = wrong 👎 
 
-    //Good to know too, is that if you do not add the attribute, then the Confidence level has to be higher then 75. i found that a pretty good 'general' 
+    //Good to know too, is that if you do not add the attribute, then the Confidence level has to be higher then 75.
+    //I found that a pretty good general confidence level 
     //confidence level.
 ```
 
