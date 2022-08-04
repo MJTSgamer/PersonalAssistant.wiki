@@ -1,3 +1,5 @@
+THIS GUIDE IS SOMEWHAT UP TO DATE, I ADDED A NEW FEATURE BUT THE GENERAL WORKING IS THE SAME*
+
 In this part i will go deeper into the working of the command system and attributes, so lets start!
 
 The way the commands a registerd is trough the help of the attributecommand. when you call the Initialize() method inside the [Command System](https://github.com/MJTSgamer/PersonalAssistant/blob/master/PersonalAssistant/Services/CommandSystem.cs) class it will iterate over every method that has the commandattribute on it. that's why EVERY method that has a command attribute on it has to be public, otherwise it will not be found. <br>**Be aware for now the commands can only be made inside ExampleCommand.cs, i will have to do some rewriting to fix that.**
