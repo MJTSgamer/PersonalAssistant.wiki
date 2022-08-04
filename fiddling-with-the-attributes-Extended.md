@@ -1,4 +1,4 @@
-THIS GUIDE IS SOMEWHAT UP TO DATE, I ADDED A NEW FEATURE BUT THE GENERAL WORKING IS THE SAME*
+# THIS GUIDE IS SOMEWHAT UP TO DATE, I ADDED A NEW FEATURE BUT THE GENERAL WORKING IS THE SAME*
 
 In this part i will go deeper into the working of the command system and attributes, so lets start!
 
