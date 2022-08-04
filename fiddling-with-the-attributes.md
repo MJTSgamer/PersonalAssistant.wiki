@@ -58,6 +58,20 @@ You can add it to the same method as the CommandAttribute and it controls how co
     //confidence level.
 ```
 
+# CommandClassAttribute Explained
+This attribute doesn't have any working parts, it is just there to tell the commandSystem that is there may be some commands in that class.
+To use it just add it to the top of a class and the rest is handled for you ;)
+
+```cs
+
+namespace PersonalAssistant
+{
+    [CommandClass]
+    public class ExampleCommands
+    {
+```
+
+
 That is everything you need to know about the attributes.
 
 again for more 'behind  the scenes' explenation go to: [fiddling with the attributes Extended](https://github.com/MJTSgamer/PersonalAssistant/wiki/fiddling-with-the-attributes-Extended)
